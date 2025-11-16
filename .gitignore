@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific - Debug and backup files
+debug_*.py
+*-backup.py
+backtest-stock-backup.py
+backtest-stock.py
+debug_backtest.py
+debug_sharpe.py
+
+# Documentation - Keep only README.md and PROJECT_DOCUMENTATION.md
+*_SUMMARY.md
+EXTENSIBLE_*.md
+CLEANUP_*.md
+*_RENAME_*.md
+
+# Generated files (allow example charts for documentation)
+*.png
+!normalized_price_comparison.png
+!trading_strategy_comparison.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+
+# Temporary files
+*.tmp
+*.temp
+temp_*
+test_*.tmp
+
+# Logs
+*.log
+logs/
