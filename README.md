@@ -79,9 +79,9 @@ A comprehensive, extensible Python framework for backtesting and comparing tradi
 
 ### Method 1: Using requirements.txt (Recommended)
 ```bash
-# Clone or download the repository
-git clone <repository-url>
-cd multi-stock-backtesting
+# Clone the repository
+git clone https://github.com/avishekanand/trading-strategy-analyzer.git
+cd trading-strategy-analyzer
 
 # Install all dependencies
 pip install -r requirements.txt
@@ -116,7 +116,7 @@ pip install -r requirements.txt
 python verify_setup.py
 
 # Test the main tool
-python backtest-stock.py --help
+python backtest_main.py --help
 
 # Run the comprehensive test suite
 cd tests && python test_backtest.py
@@ -180,7 +180,6 @@ The tool automatically generates comprehensive charts showing:
 ![Strategy Performance Analysis](trading_strategy_comparison.png)
 *4-panel analysis showing strategy returns, risk-return relationships, Sharpe ratios, and stock performance*
 
-Charts are saved as `trading_strategy_comparison.png`
 
 ### Strategy Insights
 - Detailed buying/selling explanations for each strategy
@@ -393,16 +392,21 @@ python backtest_main.py  # Includes all registered strategies
 
 ### Project Structure
 ```
-/Users/avishekanand/research/trading-strategy-analyzer/
-├── backtest_main.py              # Main backtesting tool ✨
-├── strategies.py                 # Strategy framework ✨
-├── custom_strategies_example.py  # Example custom strategies ✨
-├── tests/                        # Test directory ✨
-│   ├── test_backtest.py         # Comprehensive test suite
-│   └── TEST_SUMMARY.md          # Test documentation
-├── requirements.txt              # Dependencies
-├── README.md                     # This documentation
-└── verify_setup.py              # Setup verification
+trading-strategy-analyzer/
+├── .gitignore                        # Git ignore rules
+├── README.md                         # User documentation (this file)
+├── PROJECT_DOCUMENTATION.md          # Complete technical documentation
+├── backtest_main.py                  # Main backtesting application ✨
+├── strategies.py                     # Extensible strategy framework ✨
+├── custom_strategies_example.py      # 5 example custom strategies ✨
+├── tests/                           # Comprehensive test suite ✨
+│   ├── __init__.py                  # Test package initialization
+│   ├── test_backtest.py            # 15 tests (100% success rate)
+│   └── TEST_SUMMARY.md             # Test documentation
+├── requirements.txt                 # Python dependencies
+├── verify_setup.py                 # Installation verification
+├── normalized_price_comparison.png  # Example price chart
+└── trading_strategy_comparison.png  # Example strategy analysis
 ```
 
 ## 🧪 Testing
@@ -411,8 +415,8 @@ python backtest_main.py  # Includes all registered strategies
 The tool includes a comprehensive test suite that validates all critical functionality:
 
 ```bash
-# Run all tests
-python test_backtest.py
+# Run all tests (from project root)
+cd tests && python test_backtest.py
 ```
 
 ### Test Categories
@@ -516,13 +520,42 @@ python test_backtest.py -v
 - Does not account for market gaps or liquidity issues
 - Limited to daily data (no intraday analysis)
 
+## 🌐 Repository
+
+**GitHub**: https://github.com/avishekanand/trading-strategy-analyzer
+
+### Quick Start
+```bash
+# Clone and run
+git clone https://github.com/avishekanand/trading-strategy-analyzer.git
+cd trading-strategy-analyzer
+pip install -r requirements.txt
+python backtest_main.py --stocks AAPL MSFT TSLA
+```
+
 ## 🤝 Contributing
 
-Feel free to contribute improvements:
-- Add new trading strategies
-- Enhance visualization features
-- Improve performance metrics
-- Add new asset classes
+Contributions are welcome! Feel free to:
+- **Add new trading strategies** using the extensible framework
+- **Enhance visualization features** and chart capabilities
+- **Improve performance metrics** and analysis tools
+- **Add new asset classes** or data sources
+- **Expand test coverage** for edge cases
+- **Improve documentation** and examples
+
+### Development Setup
+```bash
+# Fork the repository on GitHub
+git clone https://github.com/yourusername/trading-strategy-analyzer.git
+cd trading-strategy-analyzer
+pip install -r requirements.txt
+
+# Run tests to ensure everything works
+cd tests && python test_backtest.py
+
+# Create your feature branch
+git checkout -b feature/your-feature-name
+```
 
 ## 📄 License
 
